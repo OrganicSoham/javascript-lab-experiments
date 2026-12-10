@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<body>
+  <h2 id="timer">10</h2>
+
+  <script>
+    let timeLeft = 10;
+    let countdown = setInterval(function () {
+      timeLeft--;
+      document.getElementById("timer").innerText = timeLeft;
+
+      if (timeLeft <= 0) {
+        clearInterval(countdown);
+        document.getElementById("timer").innerText = "Time's Up!";
+      }
+    }, 1000);
+  </script>
+</body>
+</html>
