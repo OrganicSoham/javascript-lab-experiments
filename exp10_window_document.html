@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Window & Document Demo</title>
+</head>
+<body>
+  <h3 id="heading">Window and Document Properties</h3>
+  <button onclick="showAlert()">Show Window Alert</button>
+  <p id="output"></p>
+
+  <script>
+    let winInfo = "Window Width: " + window.innerWidth +
+                  ", Height: " + window.innerHeight +
+                  "<br>Current URL: " + window.location.href;
+
+    let docInfo = "<br>Document Title: " + document.title +
+                  "<br>Last Modified: " + document.lastModified;
+
+    document.getElementById("output").innerHTML = winInfo + docInfo;
+
+    function showAlert() {
+      window.alert("Hello! This is a window.alert() method.");
+    }
+  </script>
+</body>
+</html>
