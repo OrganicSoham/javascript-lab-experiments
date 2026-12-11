@@ -1,7 +1,8 @@
 let str1 = "Hello";
 let str2 = "hello";
 
-console.log("Using === :", str1 === str2);
-console.log("Ignoring case:", str1.toLowerCase() === str2.toLowerCase());
-console.log("Using localeCompare():", str1.localeCompare(str2));
-console.log("Same length?:", str1.length === str2.length);
+document.getElementById("output").innerHTML =
+  "Using === : " + (str1 === str2) + "<br>" +
+  "Ignoring case: " + (str1.toLowerCase() === str2.toLowerCase()) + "<br>" +
+  "Using localeCompare(): " + str1.localeCompare(str2) + "<br>" +
+  "Same length?: " + (str1.length === str2.length);
