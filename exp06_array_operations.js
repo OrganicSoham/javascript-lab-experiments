@@ -1,17 +1,19 @@
 let fruits = ["Apple", "Banana", "Mango"];
-console.log("Initial Array:", fruits);
+let text = "Initial Array: " + fruits + "<br>";
 
 fruits.push("Orange");
-console.log("After push:", fruits);
+text += "After push: " + fruits + "<br>";
 
 fruits.pop();
-console.log("After pop:", fruits);
+text += "After pop: " + fruits + "<br>";
 
 fruits.unshift("Grapes");
-console.log("After unshift:", fruits);
+text += "After unshift: " + fruits + "<br>";
 
 fruits.shift();
-console.log("After shift:", fruits);
+text += "After shift: " + fruits + "<br>";
 
-console.log("Length:", fruits.length);
-console.log("Sorted:", fruits.sort());
+text += "Length: " + fruits.length + "<br>";
+text += "Sorted: " + fruits.sort();
+
+document.getElementById("output").innerHTML = text;
